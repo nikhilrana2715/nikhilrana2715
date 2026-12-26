@@ -2,12 +2,12 @@
   "repos": 41,
   "followers": 3,
   "stars": 12,
-  "live": 13,
+  "live": 14,
   "contrib": 181,
   "langs": [
     [
       "JavaScript",
-      14
+      15
     ],
     [
       "HTML",
@@ -18,11 +18,11 @@
       9
     ],
     [
-      "Python",
-      2
+      "Kotlin",
+      1
     ],
     [
-      "Kotlin",
+      "Python",
       1
     ]
   ]
